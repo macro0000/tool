@@ -1,0 +1,12 @@
+[package]
+name = "zip"
+version = "0.1.1"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+zip = "2.2"
+walkdir = "2.5"
+arboard = "3.4"
+clipboard-win = "5.4"
+winapi = { version = "0.3", features = ["winuser"] }
